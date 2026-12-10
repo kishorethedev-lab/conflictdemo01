@@ -1,3 +1,3 @@
 # conflictdemo01
 just a demo
-hi am kishore
+hi my name is kishore
